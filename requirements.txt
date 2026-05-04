@@ -1,0 +1,7 @@
+langchain
+langchain-ollama
+langchain-chroma
+langchain-core
+python-dotenv
+pandas
+streamlit
